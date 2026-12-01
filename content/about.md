@@ -7,19 +7,19 @@ menu:
 
 ## Professional profile
 
-Art historian testing how AI models handle art-historical and curatorial problems, from source analysis to exhibition planning. My background is in exhibitions, cultural events, archival research and visitor services. I work with independent arts and culture projects on coordination, editorial production, digital tools and international outreach.
+Art historian, currently testing how AI models handle art-historical and curatorial problems, from source analysis to exhibition planning. My background is in exhibitions, cultural events and archival research. I work with independent arts and culture projects on coordination, editorial production, digital tools and international outreach.
 
 ## Education
 
 {{< timeline >}}
 {{< job date="2020 – 2022" org="Warburg Institute, University of London" url="https://warburg.sas.ac.uk/study-us/ma-art-history-curatorship-renaissance-culture" role="MA Art History, Curatorship and Renaissance Culture" meta="London, UK" >}}
-MA thesis researched Botticelli's use and reinterpretation of antique architectural forms in five Adoration of the Magi paintings.
+MA thesis researched Botticelli's use and reinterpretation of antique architectural forms in five Adoration of the Magi paintings. [Read the thesis](https://works.hcommons.org/records/bnj9j-per43)
 {{< /job >}}
 
 {{< job date="2017 – 2020" org="University of York" url="https://www.york.ac.uk/study/undergraduate/courses/ba-history-of-art/" role="BA Art History" meta="York, UK" >}}
 Specialised in Renaissance period art, history of art theory and curatorship.
 
-Final thesis researched Roland Hill's twentieth-century political reinterpretation of Hogarth's Marriage à la Mode. [Read the thesis](#) <!-- replace # with the ResearchGate or Academia link -->
+Final thesis researched Roland Hill's twentieth-century political reinterpretation of Hogarth's Marriage à la Mode. <!-- BA thesis link hidden for now: add [Read the thesis](ResearchGate or Academia link) here -->
 {{< /job >}}
 {{< /timeline >}}
 

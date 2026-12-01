@@ -25,6 +25,12 @@ items:
     text: "A contained experiment in what happens, and what it looks like, when an off-the-shelf AI model is let loose on Vasari's Lives. The result is an interactive database."
     # url: "https://..."   # add the page where the interactive database lives, then uncomment these two lines
     # link_label: "Explore the database"
+  - title: "Religious Purification of Symbolic Hypertexts in Adoration of the Magi Paintings"
+    status: "Published"
+    meta: "MA thesis · Warburg Institute, University of London · 2022"
+    text: "Dumitrescu, Ioana. 2022. Religious Purification of Symbolic Hypertexts in Adoration of the Magi Paintings. MA thesis, Warburg Institute, University of London."
+    url: "https://works.hcommons.org/records/bnj9j-per43"
+    link_label: "Read on KCWorks"
   - title: "Provenance research, Museo delle Civiltà"
     status: "Completed"
     meta: "Rome · Mar – Jun 2022"
@@ -33,10 +39,11 @@ items:
     status: "Completed"
     meta: "Census of the Reception of Antique Art and Architecture · Apr – Jun 2021"
     text: "Placeholder: a short description of your research for the Census digital exhibition goes here."
-  - title: "BA thesis, University of York"
-    status: "Completed"
-    meta: "University of York · 2020"
-    text: "Roland Hill's twentieth-century political reinterpretation of Hogarth's Marriage à la Mode."
-    # url: "https://..."   # add the ResearchGate or Academia link, then uncomment these two lines
-    # link_label: "Read the thesis"
+  # BA thesis hidden for now. To show it again, remove the leading "# " from each line below.
+  # - title: "BA thesis, University of York"
+  #   status: "Completed"
+  #   meta: "University of York · 2020"
+  #   text: "Roland Hill's twentieth-century political reinterpretation of Hogarth's Marriage à la Mode."
+  #   # url: "https://..."   # add the ResearchGate or Academia link, then uncomment these two lines
+  #   # link_label: "Read the thesis"
 ---
