@@ -13,7 +13,7 @@ Art historian, currently testing how AI models handle art-historical and curator
 
 {{< timeline >}}
 {{< job date="2020 – 2022" org="Warburg Institute, University of London" url="https://warburg.sas.ac.uk/study-us/ma-art-history-curatorship-renaissance-culture" role="MA Art History, Curatorship and Renaissance Culture" meta="London, UK" >}}
-MA thesis researched Botticelli's use and reinterpretation of antique architectural forms in five Adoration of the Magi paintings. [Read the thesis](https://works.hcommons.org/records/bnj9j-per43)
+MA thesis on how classical ruins in Botticelli's five Adorations of the Magi work as symbolic hypertexts, religiously "purifying" pagan architecture by placing it at the founding moment of the Church. [Read the thesis](https://works.hcommons.org/records/bnj9j-per43)
 {{< /job >}}
 
 {{< job date="2017 – 2020" org="University of York" url="https://www.york.ac.uk/study/undergraduate/courses/ba-history-of-art/" role="BA Art History" meta="York, UK" >}}
