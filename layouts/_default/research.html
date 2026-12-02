@@ -6,11 +6,14 @@
   <ul class="research-list">
     {{ range .Params.items }}
     <li>
-      <span class="status status-{{ .status | urlize }}">{{ .status }}</span>
+      <div class="research-head"><span class="research-kind">{{ .kind }}</span><span class="status status-{{ .status | urlize }}">{{ .status }}</span></div>
       <h2>{{ .title }}</h2>
-      <small>{{ .meta }}</small>
-      <p>{{ .text }}</p>
-      {{ if .url }}<a href="{{ .url }}">{{ .link_label | default "Read online" }} →</a>{{ end }}
+      {{ with .meta }}<small>{{ . }}</small>{{ end }}
+      {{ if and .url (or .session .abstract) }}<a class="research-link" href="{{ .url }}">{{ .link_label | default "Read online" }} →</a>{{ end }}
+      {{ with .session }}<p class="research-session"><strong>Session name:</strong> {{ . }}</p>{{ end }}
+      {{ with .text }}<p>{{ . }}</p>{{ end }}
+      {{ if and .url (not (or .session .abstract)) }}<a class="research-link" href="{{ .url }}">{{ .link_label | default "Read online" }} →</a>{{ end }}
+      {{ with .abstract }}<div class="research-abstract"><h3>Abstract</h3>{{ . | markdownify }}</div>{{ end }}
     </li>
     {{ end }}
   </ul>

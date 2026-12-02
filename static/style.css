@@ -409,3 +409,36 @@ a.social-card:hover { border-color: var(--gold-soft); transform: translateY(-4px
 .page-content .job .job-date, .page-content .job .job-body h4 + p { font-size: .9rem; letter-spacing: normal; text-transform: none; color: var(--muted); margin: .2rem 0 .5rem; }
 .page-content .job .job-body h4 + p em { font-style: normal; }
 .page-content .job .job-body > p:not(h4 + p) { margin: .3rem 0 .6rem; }
+.page-content .job .job-role a { color: inherit; text-decoration: none; border-bottom: 1px solid transparent; }
+.page-content .job .job-role a:hover { color: var(--gold-soft); border-bottom-color: var(--gold-soft); }
+
+/* Research: paper type label, session and abstract */
+.research-kind { display: inline-block; margin-left: .6rem; font-size: .64rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+.research-list a.research-link { display: inline-block; margin-bottom: 1rem; }
+.page-content .research-list .research-session { font-size: .95rem; max-width: 46rem; margin: 0 0 1rem; }
+.research-abstract { max-width: 46rem; margin-top: 1.2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.page-content .research-list .research-abstract h3 { font-family: var(--sans); font-size: .72rem; font-weight: 400; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-soft); margin: 0 0 .8rem; }
+.research-list .research-abstract p { max-width: none; font-size: .95rem; line-height: 1.75; }
+.research-list .research-abstract a { font-size: inherit; letter-spacing: normal; text-transform: none; text-decoration: underline; color: var(--gold-soft); }
+.page-content .research-list .research-abstract h3 + p, .page-content .research-list .research-abstract p { text-transform: none; letter-spacing: normal; color: var(--text); font-family: inherit; font-size: .95rem; }
+
+/* Status tags right-aligned on Research; buttons and tags in full colour */
+.research-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: .4rem; }
+.research-head .research-kind { margin-left: 0; }
+.status { border-color: transparent; background: var(--gold); color: var(--text); }
+.status-upcoming { background: var(--gold-soft); color: var(--bg); }
+.status-in-development { background: var(--gold); color: var(--text); }
+.status-completed, .status-published { background: var(--greige); color: var(--navy); }
+.status-no-longer-online { background: var(--muted); color: var(--bg); }
+
+.outline-button, .research-list a.research-link { background: var(--gold-soft); border-color: var(--gold-soft); color: var(--bg); }
+.outline-button:hover, .research-list a.research-link:hover, .contact-form button:hover:not(:disabled) { background: var(--text); border-color: var(--text); color: var(--bg); text-decoration: none; }
+.contact-form button { background: var(--gold-soft); color: var(--bg); }
+.research-list a.research-link { display: inline-block; padding: .8rem 1.4rem; margin-bottom: 1rem; }
+.light .outline-button { background: var(--ink); border-color: var(--ink); color: var(--greige); }
+.light .outline-button:hover { background: var(--gold); border-color: var(--gold); color: var(--text); }
+
+.badge { border-color: transparent; background: var(--greige); color: var(--navy); }
+.badge-upcoming { background: var(--gold-soft); color: var(--bg); }
+.badge-ongoing { background: var(--gold); color: var(--text); border-color: transparent; }
+.badge-adopted { background: var(--greige); color: var(--navy); }

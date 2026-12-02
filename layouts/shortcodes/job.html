@@ -7,7 +7,7 @@
   <div class="job-logo" aria-hidden="true"><span class="job-mono">{{ substr $org 0 1 }}</span>{{ if $logo }}<img src="{{ $logo | relURL }}" alt="" loading="lazy" onerror="this.remove()">{{ else if $domain }}<img src="https://www.google.com/s2/favicons?domain={{ $domain }}&amp;sz=128" alt="" loading="lazy" onerror="this.remove()">{{ end }}</div>
   <div class="job-main">
     <h3 class="job-title">{{ if .Get "url" }}<a href="{{ .Get "url" }}">{{ $org }}</a>{{ else }}{{ $org }}{{ end }}</h3>
-    {{ with .Get "role" }}<p class="job-role">{{ . }}</p>{{ end }}
+    {{ with .Get "role" }}<p class="job-role">{{ if $.Get "roleurl" }}<a href="{{ $.Get "roleurl" }}">{{ . }}</a>{{ else }}{{ . }}{{ end }}</p>{{ end }}
     <p class="job-date">{{ $date }}{{ with .Get "meta" }} · {{ . }}{{ end }}</p>
     <div class="job-body">{{ .Inner | markdownify }}</div>
   </div>

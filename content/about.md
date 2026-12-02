@@ -12,7 +12,9 @@ Art historian, currently testing how AI models handle art-historical and curator
 ## Education
 
 {{< timeline >}}
-{{< job date="2020 – 2022" org="Warburg Institute, University of London" logo="images/warburg-emblem.jpg" url="https://warburg.sas.ac.uk/study-us/ma-art-history-curatorship-renaissance-culture" role="MA Art History, Curatorship and Renaissance Culture" meta="London, UK" >}}
+{{< job date="2020 – 2022" org="Warburg Institute, University of London" logo="images/warburg-emblem.jpg" url="https://warburg.sas.ac.uk" roleurl="https://warburg.sas.ac.uk/study-us/ma-art-history-curatorship-renaissance-culture" role="MA Art History, Curatorship and Renaissance Culture" meta="London, UK" >}}
+Studied methods for analysing the subjects of Renaissance artworks and the conditions in which they were commissioned, produced and enjoyed, alongside curatorial practice taught with National Gallery curators and archival experts.
+
 MA thesis on how classical ruins in Botticelli's five Adorations of the Magi work as symbolic hypertexts, religiously "purifying" pagan architecture by placing it at the founding moment of the Church. [Read the thesis](https://works.hcommons.org/records/bnj9j-per43)
 {{< /job >}}
 
