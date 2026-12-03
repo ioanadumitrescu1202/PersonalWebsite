@@ -22,10 +22,11 @@ items:
       The model read Vasari’s Le vite de’ più eccellenti pittori, scultori e architettori (1568), and twelve lives from Bellori’s Le vite de’ pittori, scultori et architetti moderni (1672). In the extraction instructions I defined eight relationship categories for the model to sort its findings into. The extraction produced about 730 entities and 1,500 relationships, and exposed some of the model's weak points. Unsupervised, it was prone to misreadings, since it paraphrases information rather than transcribing it. Terms and descriptions  sometimes shifted in translation and needed double-checking. Similar names were merged, combining data on different people. About half the timeline’s dates were estimated from Vasari’s chapter order rather than taken from the text. The map also makes the most-covered artists appear most important, since node size reflects recorded relationships.
 
       The paper explores how weak points such as these should shape the tool’s use: claims tied to passages, identities resolved by hand, accuracy measured against a benchmark, and responsibility for each reading kept with the scholar.
-  - title: "Title of your second paper"
-    status: "In development"
-    meta: "Paper in progress"
-    text: "Placeholder: a one or two sentence description of the paper you are developing goes here."
+  # Second paper hidden for now. To show it again, remove the leading "# " from each line below.
+  # - title: "Title of your second paper"
+  #   status: "In development"
+  #   meta: "Paper in progress"
+  #   text: "Placeholder: a one or two sentence description of the paper you are developing goes here."
   - title: "Reading Vasari with a Machine: An Experiment in Relationship Extraction"
     status: "Completed"
     kind: "Research experiment"

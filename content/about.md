@@ -28,22 +28,6 @@ Final thesis researched Roland Hill's twentieth-century political reinterpretati
 ## Work experience
 
 {{< timeline >}}
-{{< job date="May 2026 – Present" org="Room for Art" url="https://roomforart.ch" meta="Switzerland · Self-employed" >}}
-#### Product Developer, Stealth project
-*Aug 2026 – Present*
-
-- Developing a new project; details to be announced.
-
-#### Freelance Museum Guide
-*May – Sep 2026*
-
-- Researched and delivered guided museum visits for tourists.
-- Planned tour routes and selected collections and artworks to create engaging visitor experiences.
-- Synthesised information about artworks, artists and collections into accessible commentary.
-- Managed bookings, visit arrangements and customer enquiries before and during tours.
-{{< /job >}}
-
-<!-- replace # with the Dispatch website link -->
 {{< job date="Jan 2026 – Present" org="Arts and Culture Jobs Dispatch" url="#" role="Editor & Publisher" meta="Zürich, Switzerland · Project-based" >}}
 - Created and launched a Substack publication of Swiss arts and culture vacancies and practical career guidance; currently beta testing the concept and assessing demand.
 - Established an AI-assisted process to collect vacancies from approximately 100 employer websites and organise them for publication.
@@ -52,6 +36,15 @@ Final thesis researched Roland Hill's twentieth-century political reinterpretati
 - Maintain the vacancy database and refine content and formats during beta testing.
 - Planning a dedicated website, with a potential migration in November 2026 depending on beta-testing results.
 {{< /job >}}
+
+{{< job date="May – Sep 2026" org="Room for Art" url="https://roomforart.ch" role="Freelance Museum Guide" meta="Switzerland · Self-employed · Season 1 completed" >}}
+- Researched and delivered guided museum visits for tourists.
+- Planned tour routes and selected collections and artworks to create engaging visitor experiences.
+- Synthesised information about artworks, artists and collections into accessible commentary.
+- Managed bookings, visit arrangements and customer enquiries before and during tours.
+{{< /job >}}
+
+<!-- replace # with the Dispatch website link -->
 
 {{< job date="May 2024 – Jun 2025" org="Zurich Art Weekend" url="https://zurichartweekend.com" meta="Zürich, Switzerland" >}}
 #### [Executive Assistant](https://zurichartweekend.com/weekends/2025/june)
